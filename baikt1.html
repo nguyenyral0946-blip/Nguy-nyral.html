@@ -4,29 +4,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="/web/css/style4.css">
+    <title>On-Site Enquiries Form</title>
+    <link rel="stylesheet" href="web">
 </head>
 
 <body>
     <div class="form-container">
-        <img src="/web/img/cc.jpg" alt="">
-        <h2>On-Site Enquiries Form</h2>
+        <div class="form-header">
+            <div class="helmet-icon">👷‍♂️</div>
+            <h1>On-Site Enquiries Form</h1>
+        </div>
         <form>
-            <b>Name:</b>
-            <input type="text" placeholder="" required>
-            <b>Where are you:</b>
-            <input type="text" placeholder="" required>
-            <b>Street Address:</b>
-            <input type="text" placeholder="" required>
-            <b>Address Line 2:</b>
-            <input type="text" placeholder="">
-            <b>City:</b>
-            <input type="text" placeholder="" required>
-            <input type="submit" value="SUBMIT">
+            <label for="name">Name<span class="required">*</span></label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="location">Where are you<span class="required">*</span></label>
+            <input type="text" id="location" name="location" required />
+
+            <label for="street">Street Address</label>
+            <input type="text" id="street" name="street" />
+
+            <label for="address2">Address Line 2</label>
+            <input type="text" id="address2" name="address2" />
+
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" />
+
+            <button type="submit">SUBMIT</button>
         </form>
     </div>
+</body>
 
 </body>
+
+</html>
+
+
 
 </html>
