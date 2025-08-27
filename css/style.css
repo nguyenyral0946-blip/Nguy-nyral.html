@@ -1,0 +1,93 @@
+/* Reset some default styles */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #464e51;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+/* Login box container */
+
+.login-box {
+    background: linear-gradient(to bottom, #f1f1f1 70%, #e74c3c 30%);
+    border-radius: 20px;
+    padding: 30px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+
+/* Heading */
+
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #e74c3c;
+}
+
+
+/* Input fields */
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 25px;
+    background-color: #eee;
+    outline: none;
+    font-size: 14px;
+}
+
+
+/* Options row */
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+}
+
+
+/* Forgot password link */
+
+.options a {
+    font-size: 12px;
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+
+/* Login button */
+
+.options button {
+    background-color: #e74c3c;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+/* Register section */
+
+.register {
+    margin-top: 20px;
+    font-size: 13px;
+    color: white;
+}
+
+.register a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
